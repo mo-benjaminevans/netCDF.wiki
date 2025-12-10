@@ -25,6 +25,6 @@ The units would need to change. Check with what avaition do.
 `NO2_CONCENTRATION:standard_name ="mass_concentration_of_nitrogen_dioxide_in_air"`
 The units would need to change.
 
-### FMD
+### FMD - Foot and Mouth Disease
 * [TCID50_AIR_CONCENTRATION](https://github.com/mo-benjaminevans/netCDF/blob/a84b002d26d972fc98b031a3fe8d2c4712d6ef5c/example-metadata/NAME/FMD_Fields_grid1_C1_T1_202307030000.cdl#L45)
 would need a standard_name. like `"mass_content_of_biological_taxon_in_air"`
